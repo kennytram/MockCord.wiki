@@ -1,0 +1,19 @@
+## Frontend Routes
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/home`
+  + `ServerIndex`
++ `/servers/new`
+  + `ServerForm`
++ `/servers/:serverId/edit`
+  + `ServerForm`
++ `/users/:userId`
+  + `ProfileComponent`
++ `/channels/new`
+  + `ChannelForm`
++ `/channels/:channelId/edit`
+  + `ChannelForm`
